@@ -26,3 +26,5 @@ rep_obj <- as_summary_report(sample_scores$quiz_score, label = "Quiz Scores")
 print(rep_obj)
 ```
 
+No Generative AI was used in the completion of this assignment.
+
