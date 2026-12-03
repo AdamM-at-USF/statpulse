@@ -1,0 +1,23 @@
+Package: statpulse
+Title: Quick Numeric Summaries and S3 Summary Reports
+Version: 0.1.0
+Authors@R: 
+    person(given = "Adam",
+           family = "Margolis",
+           role = c("aut", "cre"),
+           email = "adammargolis@usf.edu")
+Description: Provides fast summary statistics for numeric vectors and
+    a lightweight S3 summary_report class with custom print and
+    summary methods for clean console reporting.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Suggests: 
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0)
+VignetteBuilder: knitr
+Config/roxygen2/version: 8.1.1
+Imports: 
+    stats
+Config/testthat/edition: 3
